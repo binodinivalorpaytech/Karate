@@ -1,5 +1,5 @@
 Feature: Get OTP from DB and Register
-
+* print data
 Scenario: Fetch OTP and Call Register API
 
     * def DBUtils = Java.type('utils.DBUtils')
